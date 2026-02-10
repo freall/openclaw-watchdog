@@ -8,7 +8,7 @@ OpenClaw Gateway 自动监控与修复工具，支持健康检查、自动重启
 openclaw-watchdog/
 ├── scripts/
 │   ├── watchdog.sh          # 主监控脚本
-│   └── dingtalk-notify.sh  # DingTalk 通知脚本
+│   └── serverchan-notify.sh  # ServerChan 通知脚本
 ├── config/
 │   ├── watchdog.conf.example  # 配置示例（不含敏感信息）
 │   └── watchdog.local.conf   # 本地配置（已忽略）
